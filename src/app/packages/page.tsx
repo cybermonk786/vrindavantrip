@@ -9,7 +9,7 @@ import { buildPageMetadata } from "@/lib/seo";
 import { getFAQPageSchema, getTouristTripSchema } from "@/lib/schema";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Mathura & Vrindavan Pilgrimage Tour Packages",
+  title: "Mathura Vrindavan Tour Packages",
   description:
     "Explore Mathura, Vrindavan, Gokul, Govardhan, Barsana & Agra pilgrimage tour packages with private AC vehicles, trusted drivers and clear pricing.",
   path: "/packages",

@@ -16,7 +16,7 @@ import { buildPageMetadata } from "@/lib/seo";
 import { getFAQPageSchema, getWebSiteSchema } from "@/lib/schema";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: `${siteConfig.name} | Mathura & Vrindavan Pilgrimage Tour Packages`,
+  title: `Mathura & Vrindavan Tour Packages | ${siteConfig.name}`,
   description: siteConfig.description,
   path: "/",
   absoluteTitle: true,

@@ -31,7 +31,7 @@ export async function generateMetadata({
   }
 
   return buildPageMetadata({
-    title: pkg.title,
+    title: pkg.seoTitle,
     description: pkg.seoDescription,
     path: `/packages/${pkg.slug}`,
     image: pkg.image,

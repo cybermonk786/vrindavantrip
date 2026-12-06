@@ -39,6 +39,27 @@ export function getTravelAgencySchema(): Record<string, unknown> {
       addressRegion: "Uttar Pradesh",
       addressCountry: "IN",
     },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 27.4924,
+      longitude: 77.6737,
+    },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday",
+        ],
+        opens: "00:00",
+        closes: "23:59",
+      },
+    ],
     areaServed: [
       { "@type": "City", name: "Vrindavan" },
       { "@type": "City", name: "Mathura" },

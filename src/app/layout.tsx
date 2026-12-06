@@ -14,7 +14,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} | Mathura & Vrindavan Pilgrimage Tour Packages`,
+    default: `Mathura & Vrindavan Tour Packages | ${siteConfig.name}`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -30,9 +30,6 @@ export const metadata: Metadata = {
   creator: siteConfig.name,
   publisher: siteConfig.legalName,
   category: "Travel & Tourism",
-  alternates: {
-    canonical: "/",
-  },
   robots: {
     index: true,
     follow: true,
@@ -54,7 +51,7 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
   openGraph: {
-    title: `${siteConfig.name} | Mathura, Vrindavan & Gokul Tour Packages`,
+    title: `Mathura & Vrindavan Tour Packages | ${siteConfig.name}`,
     description: siteConfig.description,
     url: siteConfig.url,
     siteName: siteConfig.name,
@@ -71,7 +68,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} | Mathura, Vrindavan & Gokul Tour Packages`,
+    title: `Mathura & Vrindavan Tour Packages | ${siteConfig.name}`,
     description: siteConfig.description,
     images: [
       {

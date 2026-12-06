@@ -7,6 +7,7 @@ export interface TourPackage {
   id: string;
   slug: string;
   title: string;
+  seoTitle: string;
   shortTitle: string;
   duration: string;
   vehicle: string;
@@ -62,6 +63,7 @@ export const packagesData: TourPackage[] = [
     id: "pkg-1",
     slug: "same-day-gokul-mathura-vrindavan",
     title: "Same Day Gokul, Mathura & Vrindavan Tour Package",
+    seoTitle: "Same Day Gokul Mathura Vrindavan Tour",
     shortTitle: "Same Day Gokul & Mathura Tour",
     duration: "1 Day / 1 Night",
     vehicle: "Private AC Vehicle",
@@ -111,6 +113,7 @@ export const packagesData: TourPackage[] = [
     id: "pkg-2",
     slug: "mathura-vrindavan-tour",
     title: "Mathura Vrindavan Tour Package",
+    seoTitle: "Mathura Vrindavan 2-Day Tour Package",
     shortTitle: "Mathura Vrindavan 2-Day Tour",
     duration: "1 Night / 2 Days",
     vehicle: "Private AC Vehicle",
@@ -159,6 +162,7 @@ export const packagesData: TourPackage[] = [
     id: "pkg-3",
     slug: "gokul-mathura-vrindavan-agra",
     title: "Gokul Mathura Vrindavan with Agra Tour Package",
+    seoTitle: "Gokul Mathura Vrindavan & Agra Tour",
     shortTitle: "Gokul Mathura & Agra Tour",
     duration: "2 Days / 1 Night",
     vehicle: "Private AC Vehicle",
@@ -206,6 +210,7 @@ export const packagesData: TourPackage[] = [
     id: "pkg-4",
     slug: "govardhan-nandgaon-barsana",
     title: "Govardhan, Nandgaon, Barsana Tour Package",
+    seoTitle: "Govardhan Nandgaon Barsana Tour Package",
     shortTitle: "Govardhan, Nandgaon & Barsana Tour",
     duration: "1 Day",
     vehicle: "Private AC Vehicle",

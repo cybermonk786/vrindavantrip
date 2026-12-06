@@ -36,7 +36,7 @@ export async function generateMetadata({
   }
 
   return buildPageMetadata({
-    title: `${dest.name} Travel & Darshan Guide`,
+    title: `${dest.name} Darshan & Travel Guide`,
     description: dest.seoDescription,
     path: `/destinations/${dest.slug}`,
     image: dest.image,

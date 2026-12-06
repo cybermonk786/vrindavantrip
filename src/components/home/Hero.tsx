@@ -26,9 +26,9 @@ export default function Hero() {
           </span>
 
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6 text-white">
-            Divine Journeys <br />
-            To Mathura, Vrindavan <br />
-            <span className="text-goldenYellow">& Beyond</span>
+            Mathura & Vrindavan <br />
+            Pilgrimage Tour Packages <br />
+            <span className="text-goldenYellow">& Private AC Cabs</span>
           </h1>
 
           <p className="text-lg text-gray-200 mb-8 leading-relaxed max-w-xl">

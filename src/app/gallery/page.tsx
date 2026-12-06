@@ -7,7 +7,7 @@ import { buildPageMetadata } from "@/lib/seo";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Vrindavan & Mathura Spiritual Photo Gallery",
+  title: "Mathura Vrindavan Photo Gallery",
   description:
     "Browse sacred photos of Prem Mandir, Banke Bihari Temple, Yamuna Ghat, Govardhan Parvat, Barsana and Nandgaon across divine Braj pilgrimage sites.",
   path: "/gallery",

@@ -8,7 +8,7 @@ import { buildPageMetadata } from "@/lib/seo";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Mathura & Vrindavan Travel Blog & Guides",
+  title: "Mathura & Vrindavan Travel Guides",
   description:
     "Read expert Mathura and Vrindavan travel guides covering temple darshan timings, Holi and Janmashtami festival tips, routes and cab booking advice.",
   path: "/blog",
