@@ -1,4 +1,4 @@
-const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://vrindavantrip.com";
+const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.vrindavantrip.com";
 const normalizedSiteUrl = rawSiteUrl.replace(/\/+$/, "");
 
 export const siteConfig = {
