@@ -93,7 +93,7 @@ export default function OpenGraphImage() {
             fontWeight: 700,
           }}
         >
-          <span>vrindavantrip.com</span>
+          <span>{siteConfig.url.replace(/^https?:\/\//, "")}</span>
           <span>Call: {siteConfig.phone}</span>
         </div>
       </div>
