@@ -1,4 +1,6 @@
-import React, { useState } from 'react';
+"use client";
+
+import React, { useState } from "react";
 
 interface DateRangeProps {
   fromDate?: string;
@@ -8,8 +10,8 @@ interface DateRangeProps {
 }
 
 export const DateRangeBox: React.FC<DateRangeProps> = ({
-  fromDate = '',
-  toDate = '',
+  fromDate = "",
+  toDate = "",
   onFromDateChange,
   onToDateChange,
 }) => {
@@ -63,7 +65,7 @@ export const DateRangeBox: React.FC<DateRangeProps> = ({
           type="date"
           value={internalTo}
           onChange={handleToChange}
-          min={internalFrom} // Ensures "To" date cannot be earlier than "From" date
+          min={internalFrom}
           className="px-3 py-2 text-sm text-gray-800 bg-gray-50 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
         />
       </div>

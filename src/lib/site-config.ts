@@ -1,17 +1,24 @@
+const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://vrindavantrip.com";
+const normalizedSiteUrl = rawSiteUrl.replace(/\/+$/, "");
+
 export const siteConfig = {
-  name: "Vrindavan Trip ",
+  name: "Vrindavan Trip",
+  legalName: "Vrindavan Trip Tourism",
   tagline: "Har Safar bharose par",
-  description: "Explore Mathura, Vrindavan, Gokul, Govardhan, Barsana and Nandgaon with comfortable vehicles, experienced drivers and well-planned pilgrimage tour packages.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://vrindavantrip.com",
+  description:
+    "Book private AC cab and guided pilgrimage tour packages for Mathura, Vrindavan, Gokul, Govardhan, Barsana & Nandgaon with Vrindavan Trip today.",
+  url: normalizedSiteUrl,
   logo: "/1000040721.png",
-  phone: "+917055177767",
+  ogImage: "/opengraph-image",
+  phone: "+91 70551 77767",
   phoneRaw: "+917055177767",
   email: "vrindavantrip.info@gmail.com",
   address: "Mathura, Uttar Pradesh, India",
+  priceRange: "₹1,499 - ₹4,999",
   socials: {
-    facebook: "https://facebook.com",
-    instagram: "https://www.instagram.com/vrindavantrip?utm_source=qr&igsh=MTJ3bjBwZzVoMWIyNA%3D%3D",
-    youtube: "https://youtube.com",
-    whatsapp: "https://whatsapp.com",
-  }
+    instagram: "https://www.instagram.com/vrindavantrip/",
+    whatsapp: "https://wa.me/917055177767",
+    facebook: "",
+    youtube: "",
+  },
 };

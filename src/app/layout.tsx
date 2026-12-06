@@ -1,46 +1,84 @@
-//import { SpeedInsights } from '@vercel/speed-insights/next';
-import type { Metadata } from 'next';
-import './globals.css';
-import Header from '@/components/layout/Header';
-import Footer from '@/components/layout/Footer';
-import OrganizationSchema from '@/components/seo/OrganizationSchema';
-import { siteConfig } from '@/lib/site-config';
+import type { Metadata, Viewport } from "next";
+import "./globals.css";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import OrganizationSchema from "@/components/seo/OrganizationSchema";
+import { siteConfig } from "@/lib/site-config";
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#0B3558",
+};
 
 export const metadata: Metadata = {
-  // SEO:
-  // The title identifies the primary topic of this page.
-  // Search engines use it as the main title in search results.
-title: {
-    default: 'Vrindavan Trip | Mathura & Vrindavan Pilgrimage Tour Packages',
-    template: '%s | Vrindavan Trip Tourism',
+  metadataBase: new URL(siteConfig.url),
+  title: {
+    default: `${siteConfig.name} | Mathura & Vrindavan Pilgrimage Tour Packages`,
+    template: `%s | ${siteConfig.name}`,
   },
-  // SEO:
-  // The description provides a concise summary of the page for search snippets.
   description: siteConfig.description,
-  
-  // SEO:
-  // Canonical URL identifies the preferred version of the page.
+  keywords: [
+    "Vrindavan tour packages",
+    "Mathura Vrindavan tour",
+    "Gokul Mathura Vrindavan cab",
+    "Govardhan Barsana Nandgaon tour",
+    "Braj pilgrimage travel agency",
+    "Mathura taxi service",
+  ],
+  authors: [{ name: siteConfig.name, url: siteConfig.url }],
+  creator: siteConfig.name,
+  publisher: siteConfig.legalName,
+  category: "Travel & Tourism",
   alternates: {
-    canonical: '/',
+    canonical: "/",
   },
-  
-  // SEO:
-  // Open Graph metadata enhances social media sharing appearance.
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/icon.png", sizes: "96x96", type: "image/png" },
+      { url: "/icon-192x192.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   openGraph: {
-    title: 'Vrindavan Trip | Mathura, Vrindavan & Gokul Tour Packages',
+    title: `${siteConfig.name} | Mathura, Vrindavan & Gokul Tour Packages`,
     description: siteConfig.description,
     url: siteConfig.url,
     siteName: siteConfig.name,
-    locale: 'en_IN',
-    type: 'website',
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: siteConfig.ogImage,
+        width: 1200,
+        height: 630,
+        alt: `${siteConfig.name} — Mathura and Vrindavan Pilgrimage Tour Packages`,
+      },
+    ],
   },
-  
-  // SEO:
-  // Twitter Card metadata for rich Twitter/X previews.
   twitter: {
-    card: 'summary_large_image',
-    title: 'Vrindavan Trip | Mathura, Vrindavan & Gokul Tour Packages',
+    card: "summary_large_image",
+    title: `${siteConfig.name} | Mathura, Vrindavan & Gokul Tour Packages`,
     description: siteConfig.description,
+    images: [
+      {
+        url: siteConfig.ogImage,
+        alt: `${siteConfig.name} — Mathura and Vrindavan Pilgrimage Tour Packages`,
+      },
+    ],
   },
 };
 
@@ -50,15 +88,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-   <html lang="en" data-scroll-behavior="smooth">
-      <head>
-        <OrganizationSchema />
-     
-      </head>
+    <html lang="en" data-scroll-behavior="smooth">
       <body className="min-h-screen flex flex-col bg-white text-textDark">
+        <OrganizationSchema />
         <Header />
         <main className="grow">{children}</main>
-         
         <Footer />
       </body>
     </html>
