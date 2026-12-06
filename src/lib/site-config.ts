@@ -3,7 +3,8 @@ const normalizedSiteUrl = rawSiteUrl.replace(/\/+$/, "");
 
 export const siteConfig = {
   name: "Vrindavan Trip",
-  legalName: "Vrindavan Trip Tourism",
+  //add tour book between
+  legalName: "Vrindavan Tour Book Trip Tourism",
   tagline: "Har Safar bharose par",
   description:
     "Book private AC cab and guided pilgrimage tour packages for Mathura, Vrindavan, Gokul, Govardhan, Barsana & Nandgaon with Vrindavan Trip today.",
