@@ -42,7 +42,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: buildDate,
     changeFrequency: "weekly",
     priority: 0.9,
-    images: [pkg.image],
   }));
 
   const destinationPages: MetadataRoute.Sitemap = destinationsData.map(
@@ -51,7 +50,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: buildDate,
       changeFrequency: "monthly",
       priority: 0.8,
-      images: [dest.image],
     })
   );
 
@@ -60,7 +58,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(post.publishedAt),
     changeFrequency: "monthly",
     priority: 0.7,
-    images: [post.image],
   }));
 
   return [...staticPages, ...packagePages, ...destinationPages, ...blogPages];
